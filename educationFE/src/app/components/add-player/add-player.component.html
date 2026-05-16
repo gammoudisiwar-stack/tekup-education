@@ -1,0 +1,36 @@
+<div class="hero overlay" style="background-image: url('assets/images/bg_3.jpg');">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-9 mx-auto text-center">
+          <h1 class="text-white">Add Player</h1>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="site-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <form #palyerForm="ngForm" (ngSubmit)="addPlayer()">
+            <div class="form-group">
+              <input type="text" class="form-control" placeholder="Name Player" [(ngModel)]="player.NamePlayer" [ngModelOptions]="{standalone:true}">
+            </div>
+            <div class="form-group">
+              <input type="text" class="form-control" placeholder="Position" [(ngModel)]="player.Position" [ngModelOptions]="{standalone:true}">
+            </div>           
+              <div class="form-group">
+                <input type="number" class="form-control" placeholder="Age" [(ngModel)]="player.Age" [ngModelOptions]="{standalone:true}">
+              </div>
+              <div class="form-group">
+                <input type="number" class="form-control" placeholder="Number" [(ngModel)]="player.Number" [ngModelOptions]="{standalone:true}">
+                </div> 
+            <div class="form-group">
+              <input type="submit" class="btn btn-primary py-3 px-5" value="Add Player">
+            </div>
+          </form>  
+        </div>
+
+      </div>
+    </div>
+  </div>

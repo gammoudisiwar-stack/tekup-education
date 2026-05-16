@@ -1,0 +1,24 @@
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>position</th>
+        <th>Age</th>
+        <th>Number</th>
+    </tr>
+    <tr *ngFor="let p of playersTab">
+        <td>{{p.id}}</td>
+        <td>{{p.NamePlayer}}</td>
+        <td>{{p.Position}}</td>
+        <td>{{p.Age}}</td>
+        <td>{{p.Number}}</td>
+        <td>
+            <button class="btn btn-success"(click)="goToDisplay(p.id)">Display</button>
+            <button class="btn btn-warning"(click)="goToEdit(p.id)">Edit</button>
+            <button class="btn btn-danger"(click)="Deleteplayer(p.id)">Delete</button>
+        </td>
+        
+    </tr>
+
+</table>
+l

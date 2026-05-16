@@ -1,0 +1,48 @@
+		<!-- Login -->
+		<div class="contact_info_container">
+			<div class="container">
+				<div class="row">
+				
+					<!-- Login Form -->
+					<div class="col-lg-8 mx-auto">
+						<div class="contact_form">
+                           
+
+              <div class="col-lg-9 mx-auto text-center contact_info_title">
+                <h1 class="text-black">Add cours</h1>
+              </div>
+							
+                           	<form #coursForm="ngForm" (ngSubmit)="addcours()">
+                                <div class="form-group">
+                                  <input type="text" class="form-control" placeholder="Title" [(ngModel)]="cours.title" [ngModelOptions]="{standalone:true}">
+                                </div>
+
+                                
+
+                                <div class="form-group">                                       
+                                     <select type="liste" class="form-control" placeholder="Teacher" [(ngModel)]="cours.teacher_id"  [ngModelOptions]="{standalone:true}">
+                                           <option *ngFor="let teacher of teachers" [value]="teacher.id">{{teacher.name}}</option>
+
+                                    </select>
+                                  </div> 
+
+                                <div class="form-group">
+                                  <input type="text" class="form-control" placeholder="Description" [(ngModel)]="cours.description" [ngModelOptions]="{standalone:true}">
+                                  </div>            
+                                  <div class="form-group">
+                                    <input type="text" class="form-control" placeholder="Price" [(ngModel)]="cours.price" [ngModelOptions]="{standalone:true}">
+                                  </div>
+                                  <div class="form-group">
+                                    <input type="text" class="form-control" placeholder="Nombre Place" [(ngModel)]="cours.nbrPlace" [ngModelOptions]="{standalone:true}">
+                                    </div> 
+                                <div class="form-group">
+                                  <input type="submit" class="btn btn-primary py-3 px-5" value="Add cours">
+                                </div>
+                              </form>  
+						</div>
+					</div>
+
+
+				</div>
+			</div>
+		</div>

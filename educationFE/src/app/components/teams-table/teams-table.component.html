@@ -1,0 +1,24 @@
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>TeamName</th>
+        <th>Fondation</th>
+        <th>Stadium</th>
+        <th>Owner</th>
+    </tr>
+
+    <tr *ngFor="let t of teamsTab">
+        <td>{{t.id}}</td>
+        <td>{{t.TeamName}}</td>
+        <td>{{t.Fondation}}</td>
+        <td>{{t.Stadium}}</td>
+        <td>{{t.Owner}}</td>
+        <td>
+            <button class="btn btn-success"(click)="goToDisplay(t.id)">Display</button>
+            <button class="btn btn-warning"(click)="goToEdit(t.id)">Edit</button>
+            <button class="btn btn-danger"(click)="Deleteplayer(t.id)">Delete</button>
+        </td>
+        
+    </tr>
+
+</table>

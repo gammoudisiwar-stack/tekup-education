@@ -1,0 +1,25 @@
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>ScoreOne</th>
+        <th>ScoreTwo</th>
+        <th>TeamOne</th>
+        <th>TeamTwo</th>
+        <th>Actions</th>
+    </tr>
+
+    <tr *ngFor="let m of matchesTab">
+        <td>{{m.id}}</td>
+        <td>{{m.scoreOne}}</td>
+        <td>{{m.scoretow}}</td>
+        <td>{{m.teamOne}}</td>
+        <td>{{m.teamtwo}}</td>
+        <td>
+            <button class="btn btn-success"(click)="goToDisplay(m.id)">Display</button>
+            <button class="btn btn-warning"(click)="goToEdit(m.id)">Edit</button>
+            <button class="btn btn-danger"(click)="DeleteMatch(m.id)">Delete</button>
+        </td>
+        
+    </tr>
+
+</table>

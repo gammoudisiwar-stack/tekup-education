@@ -1,0 +1,15 @@
+# Maven
+educationBE/target/
+educationBE/.mvn/wrapper/maven-wrapper.jar
+
+# Node
+educationFE/node_modules/
+
+# IDE
+.metadata/
+.settings/
+*.class
+*.log
+
+# Env
+educationBE/src/main/resources/application.properties

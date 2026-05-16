@@ -1,0 +1,26 @@
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Title</th>
+        <th>Description</th>
+        <th>NbrPlace</th>
+        <th>Price</th>
+        
+        
+    </tr>
+
+    <tr *ngFor="let c of coursTab">
+        <td>{{c.id}}</td>
+        <td>{{c.Title}}</td>
+        <td>{{c.Description}}</td>
+        <td>{{c.NbrPlace}}</td>
+        <td>{{c.Price}}</td>
+        <td>
+            <button class="btn btn-success"(click)="goToDisplay(m.id)">Display</button>
+            <button class="btn btn-warning"(click)="goToEdit(m.id)">Edit</button>
+            <button class="btn btn-danger"(click)="DeleteMatch(m.id)">Delete</button>
+        </td>
+        
+    </tr>
+
+</table>
